@@ -1,0 +1,6 @@
+﻿interface:
+  display_name: "PPT Builder"
+  short_description: "Create, beautify, and edit PPTX decks"
+  default_prompt: "Use $agency-ppt-builder to create or improve this PPT and deliver an editable deck."
+policy:
+  allow_implicit_invocation: true

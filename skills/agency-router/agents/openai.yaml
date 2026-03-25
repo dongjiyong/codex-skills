@@ -1,0 +1,6 @@
+﻿interface:
+  display_name: "Agency Router"
+  short_description: "Route to the right specialist skill"
+  default_prompt: "Use $agency-router to choose the best skill for this task and continue with the work."
+policy:
+  allow_implicit_invocation: true

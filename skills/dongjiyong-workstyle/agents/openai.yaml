@@ -1,0 +1,6 @@
+﻿interface:
+  display_name: "Dongjiyong Workstyle"
+  short_description: "Apply Dongjiyong's default collaboration style"
+  default_prompt: "Use $dongjiyong-workstyle to apply Dongjiyong's preferred working style to this task."
+policy:
+  allow_implicit_invocation: true
